@@ -1,4 +1,4 @@
-# Belajar GitHub
+# Belajar Git
 
 - Part 1: kenalan sama Git
 - Part 2: upload file pertama
